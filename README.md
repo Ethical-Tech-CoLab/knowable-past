@@ -6,12 +6,13 @@ The Knowable Past lets students and public-interest researchers revisit a conseq
 
 ## Status
 
-**Concept stage.** The concept is waiting for human review. Nothing has been approved, tested or built.
+**The concept was approved on December 23, 2026.** The specification is in review. Nothing has been tested or built yet.
 
 | Document | What it covers | Status |
 | --- | --- | --- |
-| [CONCEPT-IDEA.md](./CONCEPT-IDEA.md) | Why this should exist, and for whom | Draft 0.2, not reviewed |
-| [TAVILY-CREDITS.md](./TAVILY-CREDITS.md) | Limits, setup and rules for using the CoLab's Tavily credits | Proposed |
+| [CONCEPT-IDEA.md](./CONCEPT-IDEA.md) | Why this should exist, and for whom | Approved |
+| [Specification](https://github.com/Ethical-Tech-CoLab/knowable-past/pull/2) | What version 1 does | In review |
+| [TAVILY-CREDITS.md](./TAVILY-CREDITS.md) | Limits, setup and rules for using the CoLab's Tavily credits | Decided |
 | [RESEARCH.md](./RESEARCH.md) | Background, sources and possible extensions | Background |
 
 ## How the project moves forward
@@ -26,4 +27,4 @@ The project follows the [Project Startup Guide](https://github.com/Ethical-Tech-
 
 ## License
 
-Not chosen yet.
+Code is under the [MIT License](./LICENSE). Documents and teaching cases are under [CC BY 4.0](./LICENSE-CC-BY-4.0.txt), so you can reuse and adapt them if you credit the Ethical Tech CoLab. Quoted and linked material keeps its own terms.
