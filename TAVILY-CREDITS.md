@@ -36,9 +36,17 @@ Tavily's standard free plan includes 1,000 credits a month. With pay-as-you-go o
 
 The CoLab's shared `tavily.py` script uses advanced search and extract unless told otherwise, so it costs twice as much as it needs to. It also can't call Snapshot or record credits. Don't use it for this project's evidence without changes.
 
-## 4. Snapshot test budget
+## 4. The Snapshot test
 
-These figures assume Snapshot costs the same as advanced search and extract. The first call will show the real price.
+[`tools/snapshot_test.py`](./tools/snapshot_test.py) runs the test. Its pages, searches and dates are fixed in [`tools/snapshot_test_inputs.json`](./tools/snapshot_test_inputs.json) and can't change once the first call succeeds.
+
+- **Dates:** October 24, 2026, the earliest Snapshot offers, and December 19, eight weeks later.
+- **Pages:** 20 AI policy pages from 11 publishers, four of them not in English. The Internet Archive has a readable copy of every page by each date, so a page Snapshot can't return is a gap in Snapshot.
+- **Searches:** five look for a policy on the list, and five are open questions.
+
+Microsoft's pages are left out because the CoLab's website lists Microsoft among the organisations behind its work.
+
+The budget assumes Snapshot costs the same as advanced search and extract:
 
 | Step | Amount | Credits |
 | --- | --- | --- |
@@ -48,11 +56,15 @@ These figures assume Snapshot costs the same as advanced search and extract. The
 | Repeat both at least a week later | 40 pages and 20 searches | 56 |
 | **Total** | | **114** |
 
-Stop at 150 credits. If the real price would push the total past that, skip the searches and run only the page extracts. Snapshot allows 10 requests a minute by default.
+The script keeps to the budget:
+
+- It makes one search, then waits until Tavily reports what that cost.
+- It never makes a call that could take the test past 150 credits. If the real price would, it skips the searches and runs only the page extracts.
+- It stops if the account's free credits can't cover the calls that are due.
 
 ## 5. Setup steps
 
-The account owner does this once.
+The account owner does steps 1 and 2 once. Whoever runs the test does steps 3 and 4 on the same computer.
 
 1. **Create a key.** Sign in at [app.tavily.com](https://app.tavily.com), choose the CoLab's organization if you belong to more than one, and create a key named `knowable-past` with a limit of 300 credits. If the account has an annual plan, also turn on monthly resets for key limits.
 2. **Save it without showing it.** Run this in PowerShell 7 and paste the key when asked. Never paste it into a chat, an issue or a file in this repository.
@@ -62,6 +74,20 @@ The account owner does this once.
    ```
 
    Keep this project-specific name. Other CoLab scripts read `TAVILY_API_KEY`, so a key saved under that name could be spent by any of them.
+
+3. **Check the account.** This makes no paid calls. It shows the plan, the credits left and what comes next.
+
+   ```powershell
+   python tools/snapshot_test.py
+   ```
+
+4. **Run the test.** Calls are spaced to stay within Tavily's limit, so the first run takes about five minutes. Use the same command for the repeat, at least seven days later.
+
+   ```powershell
+   python tools/snapshot_test.py --spend
+   ```
+
+   Results go in `private/snapshot-test/`. Start with `report.md`.
 
 If initial development or testing needs more than 300 credits in a month, raise the key's limit for that month and then set it back. If a key is ever exposed, delete it in the Tavily dashboard and create a new one.
 
