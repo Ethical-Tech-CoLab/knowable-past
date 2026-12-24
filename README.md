@@ -11,7 +11,6 @@ The Knowable Past lets students and public-interest researchers revisit a conseq
 | Document | What it covers | Status |
 | --- | --- | --- |
 | [CONCEPT-IDEA.md](./CONCEPT-IDEA.md) | Why this should exist, and for whom | Draft 0.2, not reviewed |
-| [SPECIFICATION.md](./SPECIFICATION.md) | What version 1 does | Draft 0.1, waiting on the concept |
 | [TAVILY-CREDITS.md](./TAVILY-CREDITS.md) | Limits, setup and rules for using the CoLab's Tavily credits | Proposed |
 | [RESEARCH.md](./RESEARCH.md) | Background, sources and possible extensions | Background |
 
