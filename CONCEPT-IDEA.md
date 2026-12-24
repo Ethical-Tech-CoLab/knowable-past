@@ -6,13 +6,13 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft for human review · concept stage only |
+| Status | Draft 0.2 for human review · concept stage only |
 | Project lead | Yorke E. Rhodes III / Ethical Tech CoLab |
 | Drafting assistance | Microsoft Copilot |
 | Reviewer(s) | Not yet assigned |
 | Created / last updated | 2026-12-23 / 2026-12-23 |
-| Proposed repository | `Ethical-Tech-CoLab/the-knowable-past` |
-| Companion | [RESEARCH.md](./RESEARCH.md) · research background, sources and possible extensions |
+| Repository | [`Ethical-Tech-CoLab/knowable-past`](https://github.com/Ethical-Tech-CoLab/knowable-past) |
+| Companions | [RESEARCH.md](./RESEARCH.md) · research background, sources and possible extensions<br>[TAVILY-CREDITS.md](./TAVILY-CREDITS.md) · proposed limits and setup for Tavily |
 | Method | [Ethical Tech CoLab Project Startup Guide](https://github.com/Ethical-Tech-CoLab/project-startup-guide) · [method overview](https://yorkerhodes3.github.io/portfolio/p/project-startup-guide/) · [prior CoLab concept](https://github.com/Ethical-Tech-CoLab/frontier-half-life/blob/main/CONCEPT-IDEA.md) |
 
 ## 1. One-sentence pitch
@@ -40,7 +40,9 @@ Workers and communities could bear the cost of a false inference or unsafe discl
 
 ## 4. The idea
 
-**Proposed first case: The Disappearing Supplier.** A factory appears on one dated supplier list and not the next. Is the difference meaningful enough to act on? Begin with a fictional classroom case so nobody has to expose a worker or accuse a real company to test the method. Treat Tavily Snapshot as a possible source, not a dependency.
+**Proposed first case: The Disappearing Supplier.** A factory appears on one dated supplier list and not the next. Is the difference meaningful enough to act on? Begin with a fictional classroom case so nobody has to expose a worker or accuse a real company to test the method. The exercise runs on paper and needs no web search. A fair comparison needs two matched cases, because nobody can work through the same case twice with fresh eyes.
+
+**Proposed separate test: Tavily Snapshot.** Treat Snapshot as a possible source for later cases, not a dependency. One small test, capped at 150 credits, would check whether it returns usable dated copies of public AI policy pages. Supplier lists are a poor fit for this test: standard snapshot dates begin on October 24, 2026, which leaves little time for a list to change. See [TAVILY-CREDITS.md](./TAVILY-CREDITS.md).
 
 **A day in the life:**
 
@@ -55,30 +57,31 @@ The broader research agenda includes AI disclosure changes, remedy verification,
 
 ## 5. What success looks like
 
-Proposed review targets, not measured outcomes or promised dates.
+Proposed review targets, not measured outcomes or promised dates. The January dates assume a first rehearsal with CoLab volunteers, not a class.
 
 | Signal | How to measure it | Draft target | By when |
 | --- | --- | --- | --- |
-| Evidence can be checked | A second reader traces every consequential assertion to a dated source or an explicitly marked inference with supporting records. | 100% traceable; unknowns stay unknown | Before any case is used |
-| Time boundaries hold | Inspect every round, including titles, metadata and citations, against the cutoff and a withheld later source. | Zero later items visible before release; same eligible item IDs on replay | Before pilot |
-| Judgment is inspectable | Reviewers independently reconstruct the action, rationale, uncertainty and evidence that would change it. | Two reviewers can reconstruct each round without seeing the outcome | First dry run |
-| The method helps | Compare outcome-contaminated rationales and warranted inquiries across matched cases, using a rubric set in advance. | Fewer hindsight errors with no fall in warranted inquiries; report counts and inconclusive results | First approved comparative study |
+| Evidence can be checked | A second reader traces every consequential assertion to a dated source or an explicitly marked inference with supporting records. | 100% traceable; unknowns stay unknown | Before any case is used; proposed January 22, 2027 |
+| Time boundaries hold | Inspect every round, including titles, metadata and citations, against the cutoff and a withheld later source. | Zero later items visible before release; same eligible item IDs on replay | Before the rehearsal; proposed January 22, 2027 |
+| Judgment is inspectable | Reviewers independently reconstruct the action, rationale, uncertainty and evidence that would change it. | Two reviewers can reconstruct each round without seeing the outcome | First rehearsal; proposed by January 29, 2027 |
+| The method helps | Compare outcome-contaminated rationales and warranted inquiries across matched cases, using a rubric set in advance. | Fewer hindsight errors with no fall in warranted inquiries; report counts and inconclusive results | First approved comparative study; no date until the rehearsal is reviewed |
 
-These targets test the method, not the prevalence of abuse. A small dry run cannot establish effectiveness.
+These targets test the method, not the prevalence of abuse. A small rehearsal cannot establish effectiveness.
 
 ## 6. Explicitly out of scope (initial release)
 
 - No real-person profiling, live investigations, public allegations, automatic supplier sanctions or claims about a party’s actual knowledge.
 - No inference that a missing webpage proves concealment, that an omitted supplier was dropped or that a public promise establishes remedy.
 - No claims to replay the entire web, reproduce a person’s search history or remove knowledge from a trained model.
-- No platform build, paid API commitment, public dataset or deployment at this stage.
+- No platform build, paid API commitment, public dataset or deployment at this stage. The one proposed exception is the capped Snapshot test in §4, and it needs the Tavily account owner’s agreement first.
 
 ## 7. Constraints and realities
 
-- **Time and money:** Favor a self-contained, no-cost paper rehearsal first. Schedule, staffing and spending remain open. No vendor access is assumed.
+- **Time and money:** Favor a self-contained, no-cost paper rehearsal first. Schedule, staffing and spending remain open. No vendor access is assumed. The proposed Tavily limit is 250 credits a month, about $2 at its pay-as-you-go rate.
 - **Evidence:** Preserve the source version, evidence of availability, capture date, cutoff and uncertainty separately. Record gaps by language and source type. If timing is uncertain, set the item aside for the debrief. See [research §§1, 8 and 9](./RESEARCH.md).
 - **Skills:** A domain reviewer should challenge the sourcing inference. A second reader should test chronology, ambiguous matches and alternative explanations. An AI system cannot approve its own work.
-- **Care and permissions:** Keep sensitive material and credentials out of Git. Before any real case or participant study, establish data rights, safety review, applicable institutional review and a correction process. Do not equate public access with permission to republish.
+- **Care and permissions:** Keep sensitive material and credentials out of Git. Before any real case or participant study, establish data rights, safety review, applicable institutional review and a correction process. If an instructor would study their own students, get the institutional decision before collecting class data. Do not equate public access with permission to republish.
+- **Independence:** The CoLab’s website lists Tavily and Sayari among “the organisations behind the work.” Any publication that relies on either should disclose that relationship.
 
 ## 8. Alternatives considered
 
@@ -92,16 +95,31 @@ These targets test the method, not the prevalence of abuse. A small dry run cann
 
 ## 9. Open questions
 
-- [ ] **Q1 · Audience:** Is the first decision a teaching problem for students or a verification problem for investigators? Proposed: students first.
-- [ ] **Q2 · Case:** Should the first exercise use the fictional supplier case or dated AI policy changes? Proposed: the supplier case, with AI policy as the first public-source alternative.
-- [ ] **Q3 · Evidence:** What minimum evidence of availability is sufficient? Who resolves ambiguous dates and disputed facility identities?
-- [ ] **Q4 · Evaluation:** Who will mark the cases without seeing outcomes? What counts as a warranted inquiry, and how should a harmful false alarm be recorded?
-- [ ] **Q5 · Safeguards:** Who can veto a case or request a correction? Which permissions are required before involving students in research or using real records?
-- [ ] **Q6 · Form:** What result would justify moving beyond paper? Can the first study proceed if no commercial archive is available?
+The proposed answers are drafts. A question is ticked only when the project lead confirms or changes its answer.
 
-## 10. Human review and sign-off
+- [ ] **Q1 · Audience:** Is the first decision a teaching problem for students or a verification problem for investigators? **Proposed:** students first, starting with a rehearsal for CoLab volunteers.
+- [ ] **Q2 · Case:** Should the first exercise use the fictional supplier case or dated AI policy changes? **Proposed:** the supplier case. Use AI policy pages only for the separate Snapshot test, and as the first public-source alternative.
+- [ ] **Q3 · Evidence:** What minimum evidence of availability is sufficient? Who resolves ambiguous dates and disputed facility identities? **Proposed:** a dated record, such as an archive capture, showing the item was public on or before the cutoff. A date printed on the page is not enough. The second reviewer settles disputes, and anything unsettled waits for the debrief.
+- [ ] **Q4 · Evaluation:** Who will mark the cases without seeing outcomes? What counts as a warranted inquiry, and how should a harmful false alarm be recorded? **Proposed:** two people who neither wrote nor ran the case. The case author and second reviewer agree in advance which actions the evidence supports in each round. Count false alarms and missed warnings separately.
+- [ ] **Q5 · Safeguards:** Who can veto a case or request a correction? Which permissions are required before involving students in research or using real records? **Proposed:** either the project lead or the second reviewer can stop a case. Anyone can ask for a correction by opening an issue in this repository. The rehearsal uses invented cases and collects no names. Student research and real records wait for institutional review.
+- [ ] **Q6 · Form:** What result would justify moving beyond paper? Can the first study proceed if no commercial archive is available? **Proposed:** move beyond paper only if paper cannot keep later facts out, or if searching for evidence proves essential to the lesson. The first study does not need a commercial archive.
+- [ ] **Q7 · People:** Who is the second reviewer, and who owns the CoLab’s Tavily account? No proposal; the project lead needs to name them.
+
+## 10. Assumptions
+
+| We assume | Risk if wrong | How we would find out |
+| --- | --- | --- |
+| Ordinary case discussions produce enough hindsight errors to be worth fixing. | **High.** The project would have no purpose. | Count them in the comparison sessions. If there are few, stop. |
+| A staged reveal reduces those errors without discouraging justified inquiry. | **High.** The method would not help. | Compare the formats on matched cases. |
+| Two fictional cases can be made similarly difficult. | **Medium.** The comparison would be unfair. | The second reviewer compares them before use. |
+| The CoLab can find a second reviewer, a facilitator, two scorers and at least four volunteers in January. | **Medium.** The rehearsal would shrink to a walkthrough. | Confirm names before setting a date. |
+| Snapshot returns usable dated copies at an affordable price. | **Low.** The exercise does not depend on it. | Run the capped test. |
+
+## 11. Human review and sign-off
 
 **Decision requested:** Is this problem worth specifying, for this audience, with these boundaries? Review the concept in the project lead’s own words before advancing. The research companion is background, not a second approval.
+
+A draft specification was started early at the project lead’s request. It has no standing until this decision is recorded.
 
 - [ ] A human reviewer can restate the intended user, decision and benefit without naming a technology.
 - [ ] The proposed first case, independent comparison, evidence rules and reasons to stop are clear.
