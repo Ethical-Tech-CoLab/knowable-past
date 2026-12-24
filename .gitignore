@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+.vscode/mcp.local.json
+
+# Participant records, raw page captures, Tavily test results and original drafts
+private/
+
+# Local tools
+node_modules/
+.venv/
+__pycache__/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Logs
+*.log
