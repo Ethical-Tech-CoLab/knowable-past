@@ -1,0 +1,42 @@
+{
+  "about": "Fixed inputs for tools/snapshot_test.py. Each archived pair gives the Internet Archive captures (UTC) that show the page was public by each snapshot date.",
+  "chosen": "2026-12-23",
+  "snapshot_dates": ["2026-10-24", "2026-12-19"],
+  "credit_cap": 150,
+  "days_before_repeat": 7,
+  "results_per_search": 10,
+  "pages": [
+    {"address": "https://openai.com/policies/usage-policies/", "language": "English", "archived": ["20261022075611", "20261219232137"]},
+    {"address": "https://openai.com/policies/privacy-policy/", "language": "English", "archived": ["20261024042612", "20261219233331"]},
+    {"address": "https://www.anthropic.com/legal/aup", "language": "English", "archived": ["20261024120451", "20261219235718"]},
+    {"address": "https://www.anthropic.com/legal/privacy", "language": "English", "archived": ["20261024061130", "20261219235718"]},
+    {"address": "https://www.anthropic.com/responsible-scaling-policy", "language": "English", "archived": ["20261023034016", "20261219121818"]},
+    {"address": "https://policies.google.com/terms/generative-ai/use-policy", "language": "English", "archived": ["20261024231301", "20261219105157"]},
+    {"address": "https://support.google.com/gemini/answer/13594961", "language": "English", "archived": ["20261024231258", "20261219213201"]},
+    {"address": "https://ai.google/principles/", "language": "English", "archived": ["20261024033643", "20261217175259"]},
+    {"address": "https://x.ai/legal/acceptable-use-policy", "language": "English", "archived": ["20261023055545", "20261129230327"]},
+    {"address": "https://legal.mistral.ai/terms/usage-policy", "language": "English", "archived": ["20261024120533", "20261219091757"]},
+    {"address": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html", "language": "English", "archived": ["20261023205135", "20261219160710"]},
+    {"address": "https://docs.cohere.com/docs/usage-policy", "language": "English", "archived": ["20261023080445", "20261112114133"]},
+    {"address": "https://aws.amazon.com/ai/responsible-ai/policy/", "language": "English", "archived": ["20261024232609", "20261218193027"]},
+    {"address": "https://stability.ai/use-policy", "language": "English", "archived": ["20261019154758", "20261218011521"]},
+    {"address": "https://huggingface.co/content-policy", "language": "English", "archived": ["20261019081851", "20261218031334"]},
+    {"address": "https://www.nvidia.com/en-us/agreements/trustworthy-ai/terms/", "language": "English", "archived": ["20261015193205", "20261218224238"]},
+    {"address": "https://openai.com/fr-FR/policies/usage-policies/", "language": "French", "archived": ["20260812163158", "20261219095203"]},
+    {"address": "https://openai.com/bn-BD/policies/usage-policies/", "language": "Bengali", "archived": ["20260211004049", "20261219092124"]},
+    {"address": "https://openai.com/vi-VN/policies/usage-policies/", "language": "Vietnamese", "archived": ["20260211005043", "20261219103202"]},
+    {"address": "https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html", "language": "Chinese", "archived": ["20261012192242", "20261203180652"]}
+  ],
+  "searches": [
+    "OpenAI usage policies",
+    "Anthropic responsible scaling policy",
+    "Google generative AI prohibited use policy",
+    "DeepSeek privacy policy",
+    "politiques d'utilisation OpenAI",
+    "how AI chatbots use conversations to train models and how to opt out",
+    "AI developers disclose training data sources",
+    "pay and working conditions for AI data labeling contractors",
+    "changes to frontier AI safety frameworks in 2026",
+    "AI company human rights and supply chain policy"
+  ]
+}

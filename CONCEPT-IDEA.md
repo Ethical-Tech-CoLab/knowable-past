@@ -6,10 +6,10 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Draft 0.2 for human review · concept stage only |
+| Status | Approved for specification on December 23, 2026 · building is not approved |
 | Project lead | Yorke E. Rhodes III / Ethical Tech CoLab |
 | Drafting assistance | Microsoft Copilot |
-| Reviewer(s) | Not yet assigned |
+| Reviewer(s) | Yorke E. Rhodes III, project lead · second reviewer not named yet |
 | Created / last updated | 2026-12-23 / 2026-12-23 |
 | Repository | [`Ethical-Tech-CoLab/knowable-past`](https://github.com/Ethical-Tech-CoLab/knowable-past) |
 | Companions | [RESEARCH.md](./RESEARCH.md) · research background, sources and possible extensions<br>[TAVILY-CREDITS.md](./TAVILY-CREDITS.md) · proposed limits and setup for Tavily |
@@ -42,7 +42,7 @@ Workers and communities could bear the cost of a false inference or unsafe discl
 
 **Proposed first case: The Disappearing Supplier.** A factory appears on one dated supplier list and not the next. Is the difference meaningful enough to act on? Begin with a fictional classroom case so nobody has to expose a worker or accuse a real company to test the method. The exercise runs on paper and needs no web search. A fair comparison needs two matched cases, because nobody can work through the same case twice with fresh eyes.
 
-**Proposed separate test: Tavily Snapshot.** Treat Snapshot as a possible source for later cases, not a dependency. One small test, capped at 150 credits, would check whether it returns usable dated copies of public AI policy pages. Supplier lists are a poor fit for this test: standard snapshot dates begin on October 24, 2026, which leaves little time for a list to change. See [TAVILY-CREDITS.md](./TAVILY-CREDITS.md).
+**Separate test: Tavily Snapshot.** Treat Snapshot as a possible source for later cases, not a dependency. One small test, capped at 150 credits, will check whether it returns usable dated copies of public AI policy pages. The project lead approved this test on December 23, 2026. Supplier lists are a poor fit for this test: standard snapshot dates begin on October 24, 2026, which leaves little time for a list to change. See [TAVILY-CREDITS.md](./TAVILY-CREDITS.md).
 
 **A day in the life:**
 
@@ -73,15 +73,15 @@ These targets test the method, not the prevalence of abuse. A small rehearsal ca
 - No real-person profiling, live investigations, public allegations, automatic supplier sanctions or claims about a party’s actual knowledge.
 - No inference that a missing webpage proves concealment, that an omitted supplier was dropped or that a public promise establishes remedy.
 - No claims to replay the entire web, reproduce a person’s search history or remove knowledge from a trained model.
-- No platform build, paid API commitment, public dataset or deployment at this stage. The one proposed exception is the capped Snapshot test in §4, and it needs the Tavily account owner’s agreement first.
+- No platform build, paid API commitment, public dataset or deployment at this stage. The one exception is the capped Snapshot test in §4.
 
 ## 7. Constraints and realities
 
-- **Time and money:** Favor a self-contained, no-cost paper rehearsal first. Schedule, staffing and spending remain open. No vendor access is assumed. The proposed Tavily limit is 250 credits a month, about $2 at its pay-as-you-go rate.
+- **Time and money:** Favor a self-contained, no-cost paper rehearsal first. Schedule, staffing and spending remain open. No vendor access is assumed. The project can use up to 300 of the CoLab’s free Tavily credits a month. Initial development and testing is exempt from that limit, and pay-as-you-go stays off.
 - **Evidence:** Preserve the source version, evidence of availability, capture date, cutoff and uncertainty separately. Record gaps by language and source type. If timing is uncertain, set the item aside for the debrief. See [research §§1, 8 and 9](./RESEARCH.md).
 - **Skills:** A domain reviewer should challenge the sourcing inference. A second reader should test chronology, ambiguous matches and alternative explanations. An AI system cannot approve its own work.
 - **Care and permissions:** Keep sensitive material and credentials out of Git. Before any real case or participant study, establish data rights, safety review, applicable institutional review and a correction process. If an instructor would study their own students, get the institutional decision before collecting class data. Do not equate public access with permission to republish.
-- **Independence:** The CoLab’s website lists Tavily and Sayari among “the organisations behind the work.” Any publication that relies on either should disclose that relationship.
+- **Independence:** The CoLab’s website lists Tavily and Sayari among “the organisations behind the work,” and its Tavily credits are free. Any publication that relies on either company should say so.
 
 ## 8. Alternatives considered
 
@@ -95,7 +95,7 @@ These targets test the method, not the prevalence of abuse. A small rehearsal ca
 
 ## 9. Open questions
 
-The proposed answers are drafts. A question is ticked only when the project lead confirms or changes its answer.
+The project lead approved the concept with these proposed answers in place, so they stand until someone changes them. A question is ticked only once it has been answered directly.
 
 - [ ] **Q1 · Audience:** Is the first decision a teaching problem for students or a verification problem for investigators? **Proposed:** students first, starting with a rehearsal for CoLab volunteers.
 - [ ] **Q2 · Case:** Should the first exercise use the fictional supplier case or dated AI policy changes? **Proposed:** the supplier case. Use AI policy pages only for the separate Snapshot test, and as the first public-source alternative.
@@ -103,23 +103,23 @@ The proposed answers are drafts. A question is ticked only when the project lead
 - [ ] **Q4 · Evaluation:** Who will mark the cases without seeing outcomes? What counts as a warranted inquiry, and how should a harmful false alarm be recorded? **Proposed:** two people who neither wrote nor ran the case. The case author and second reviewer agree in advance which actions the evidence supports in each round. Count false alarms and missed warnings separately.
 - [ ] **Q5 · Safeguards:** Who can veto a case or request a correction? Which permissions are required before involving students in research or using real records? **Proposed:** either the project lead or the second reviewer can stop a case. Anyone can ask for a correction by opening an issue in this repository. The rehearsal uses invented cases and collects no names. Student research and real records wait for institutional review.
 - [ ] **Q6 · Form:** What result would justify moving beyond paper? Can the first study proceed if no commercial archive is available? **Proposed:** move beyond paper only if paper cannot keep later facts out, or if searching for evidence proves essential to the lesson. The first study does not need a commercial archive.
-- [ ] **Q7 · People:** Who is the second reviewer, and who owns the CoLab’s Tavily account? No proposal; the project lead needs to name them.
+- [ ] **Q7 · People:** Who is the second reviewer, and who owns the CoLab’s Tavily account? **Answered in part:** Yorke E. Rhodes III owns the Tavily account as CoLab lead. The second reviewer still needs a name.
 
 ## 10. Assumptions
 
 | We assume | Risk if wrong | How we would find out |
 | --- | --- | --- |
-| Ordinary case discussions produce enough hindsight errors to be worth fixing. | **High.** The project would have no purpose. | Count them in the comparison sessions. If there are few, stop. |
+| Ordinary case discussions produce enough hindsight errors to be worth fixing. | **High.** The project would have no purpose. | Count them in the later comparison study, because the January rehearsal is too small to show this. If there are few, stop. |
 | A staged reveal reduces those errors without discouraging justified inquiry. | **High.** The method would not help. | Compare the formats on matched cases. |
 | Two fictional cases can be made similarly difficult. | **Medium.** The comparison would be unfair. | The second reviewer compares them before use. |
-| The CoLab can find a second reviewer, a facilitator, two scorers and at least four volunteers in January. | **Medium.** The rehearsal would shrink to a walkthrough. | Confirm names before setting a date. |
+| The CoLab can find a second reviewer and three volunteers in January. | **Medium.** The rehearsal would shrink to a walkthrough. | Confirm names before setting a date. |
 | Snapshot returns usable dated copies at an affordable price. | **Low.** The exercise does not depend on it. | Run the capped test. |
 
 ## 11. Human review and sign-off
 
 **Decision requested:** Is this problem worth specifying, for this audience, with these boundaries? Review the concept in the project lead’s own words before advancing. The research companion is background, not a second approval.
 
-A draft specification was started early at the project lead’s request. It has no standing until this decision is recorded.
+A draft specification was started early at the project lead’s request. With this approval recorded, it can go to review.
 
 - [ ] A human reviewer can restate the intended user, decision and benefit without naming a technology.
 - [ ] The proposed first case, independent comparison, evidence rules and reasons to stop are clear.
@@ -128,6 +128,8 @@ A draft specification was started early at the project lead’s request. It has 
 
 | Reviewer | Date | Verdict | Conditions / changes required |
 | --- | --- | --- | --- |
-| Unassigned | Pending | **Not reviewed** | Record the human decision here. |
+| Yorke E. Rhodes III, project lead | 2026-12-23 | **Approved for specification** | Use fewer people in the rehearsal. §10 now assumes five, including the project lead, instead of nine. |
+
+The project lead gave this verdict directly and did not fill in the checklist above.
 
 Choose **approve for specification**, **revise**, or **stop**. Approval here would authorize drafting `SPECIFICATION.md` only. Follow with separately reviewed `PLAN.md` and `BACKLOG.md` before building. Do not infer consent for research participation, publication or vendor use from a document approval.

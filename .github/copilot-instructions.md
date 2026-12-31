@@ -26,7 +26,8 @@ The Knowable Past is an Ethical Tech CoLab research project. People revisit a de
 
 ## Tavily
 
-- Follow `TAVILY-CREDITS.md`. Make no paid calls until the account owner has agreed and the project key is limited.
+- Follow `TAVILY-CREDITS.md`. The limit is 300 credits a month, with initial development and testing exempt. Pay-as-you-go stays off.
+- Log every paid call before making the next one, and never go past a test's own cap.
 - Read the key only from `KNOWABLE_PAST_TAVILY_KEY`. Never print it, log it or ask for it in chat.
 - Don't use `TAVILY_API_KEY` or a Tavily MCP server for this project's evidence. They can spend other projects' credits, and they don't keep our log.
 - Never put names or personal details of workers, witnesses or organizers in a query.
